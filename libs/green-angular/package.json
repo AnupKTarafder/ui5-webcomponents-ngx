@@ -1,0 +1,14 @@
+{
+  "name": "@green/angular",
+  "version": "0.1.0",
+  "peerDependencies": {
+    "@angular/common": "^20.0.0",
+    "@angular/core": "^20.0.0",
+    "@angular/forms": "^20.0.0",
+    "@sebgroup/green-core": "^2.0.0"
+  },
+  "dependencies": {
+    "tslib": "^2.0.0",
+    "rxjs": "^7.0.0"
+  }
+}

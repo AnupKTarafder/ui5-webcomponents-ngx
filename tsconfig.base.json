@@ -22,6 +22,9 @@
       "@fundamental-styles/theming-ngx/src/themes/*": [
         "libs/fundamental-styles/src/themes/*"
       ],
+      "@green/angular": ["libs/green-angular/src/index.ts"],
+      "@green/angular/*": ["libs/green-angular/*"],
+      "@green/schema-parser": ["libs/green-schema-parser/src/index.ts"],
       "@ui5/library-one": ["libs/library-one/src/index.ts"],
       "@ui5/library-one/library-two": [
         "libs/library-one/library-two/src/index.ts"

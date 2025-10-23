@@ -1,0 +1,22 @@
+{
+  "name": "green-schema-parser",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "libs/green-schema-parser/src",
+  "projectType": "library",
+  "tags": [],
+  "targets": {
+    "build": {
+      "executor": "@nx/js:tsc",
+      "outputs": ["{options.outputPath}"],
+      "options": {
+        "outputPath": "dist/libs/green-schema-parser",
+        "main": "libs/green-schema-parser/src/index.ts",
+        "tsConfig": "libs/green-schema-parser/tsconfig.lib.json",
+        "assets": ["libs/green-schema-parser/*.md"]
+      }
+    },
+    "lint": {
+      "executor": "@nx/eslint:lint"
+    }
+  }
+}
